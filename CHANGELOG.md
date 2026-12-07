@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/Jmainguy/statuscode/compare/v2.0.0...v2.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update Ruby images and locked gems ([#77](https://github.com/Jmainguy/statuscode/issues/77)) ([6c0e7e2](https://github.com/Jmainguy/statuscode/commit/6c0e7e29e2200cc0d034bec2e9e5870c0a692844))
+
 ## [2.0.0](https://github.com/Jmainguy/statuscode/compare/v1.0.1...v2.0.0) (2026-08-23)
 
 
