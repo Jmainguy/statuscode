@@ -9,7 +9,7 @@ RUN gem install bundler --version 4.0.22 --no-document \
     && bundle config set without 'development test' \
     && bundle install --jobs 4
 
-FROM cgr.dev/chainguard/ruby:latest@sha256:26c25a3e74afe296cc62677a9cecb533335ae627008cdd40ccef2e06e4e4b831
+FROM cgr.dev/chainguard/ruby:latest@sha256:ba3c82d62ee695f2e59405f019f80cb76835c06bb9fe14dc780caba1353b7ac7
 WORKDIR /work
 
 ENV GEM_HOME=/work/vendor/ruby/4.0.0
