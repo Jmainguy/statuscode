@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/ruby:latest-dev@sha256:b3e852a523fac55410decfd7cd95ef26fb04b9af0e4cc3c53a72732e33e71ca6 AS builder
+FROM cgr.dev/chainguard/ruby:latest-dev@sha256:425682f4b49a974af303d00ecdebcece243799be4c98a44f9d9993054eb2d39d AS builder
 WORKDIR /work
 
 ENV GEM_HOME=/work/vendor
