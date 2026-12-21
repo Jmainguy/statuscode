@@ -4,7 +4,7 @@ WORKDIR /work
 ENV GEM_HOME=/work/vendor
 ENV BUNDLE_PATH=/work/vendor
 COPY Gemfile Gemfile.lock /work/
-RUN gem install bundler --version 4.0.22 --no-document \
+RUN gem install bundler --version 4.1.2 --no-document \
     && bundle config set deployment true \
     && bundle config set without 'development test' \
     && bundle install --jobs 4
