@@ -1,10 +1,10 @@
-FROM cgr.dev/chainguard/ruby:latest-dev@sha256:7dc602faf434e394617b22c8057c16f2376686a3f169f7a7c562e0c86d80a884 AS builder
+FROM cgr.dev/chainguard/ruby:latest-dev@sha256:8f474d8a8a2892987073ae985cdbe55cf95683e904a5ad007c6ee085b5b0bbc5 AS builder
 WORKDIR /work
 
 ENV GEM_HOME=/work/vendor
 ENV BUNDLE_PATH=/work/vendor
 COPY Gemfile Gemfile.lock /work/
-RUN gem install bundler --version 4.0.22 --no-document \
+RUN gem install bundler --version 4.1.2 --no-document \
     && bundle config set deployment true \
     && bundle config set without 'development test' \
     && bundle install --jobs 4
